@@ -1,1 +1,12 @@
-# java-notes
+[DuplicateElement.java](https://github.com/user-attachments/files/29923897/DuplicateElement.java)
+# java-notes[FetchMidSort.java](https://github.com/user-attachments/files/29923898/FetchMidSort.java)[DistinctElemnet.java](https://github.com/user-attachments/files/29923910/DistinctElemnet.java)
+[ArrayList.java](https://github.com/user-attachments/files/29923909/ArrayList.java)
+[ArrayLeader.java](https://github.com/user-attachments/files/29923908/ArrayLeader.java)
+[SumofArray.java](https://github.com/user-attachments/files/29923907/SumofArray.java)
+[smallpalin.java](https://github.com/user-attachments/files/29923906/smallpalin.java)
+[SecondMaxElement.java](https://github.com/user-attachments/files/29923905/SecondMaxElement.java)
+[removeDuplicate.java](https://github.com/user-attachments/files/29923904/removeDuplicate.java)
+[PersonDriver.java](https://github.com/user-attachments/files/29923903/PersonDriver.java)
+[MaxValue.java](https://github.com/user-attachments/files/29923902/MaxValue.java)
+[LinearSearch.java](https://github.com/user-attachments/files/29923900/LinearSearch.java)
+[LinearRecursion.java](https://github.com/user-attachments/files/29923899/LinearRecursion.java)
